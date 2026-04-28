@@ -1,0 +1,42 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #e596c8;
+}
+
+form {
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 10px;
+  margin: 5px;
+}
+
+button {
+  padding: 10px;
+  cursor: pointer;
+}
+
+#taskList {
+  list-style: none;
+  padding: 0;
+}
+
+.task-card {
+  background: rgb(233, 92, 212);
+  margin: 10px auto;
+  padding: 15px;
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(230, 113, 183, 0.2);
+}
+
+.delete-btn {
+  margin-top: 10px;
+  background: rgb(0, 0, 0);
+  color: rgb(233, 73, 211);
+  border: none;
+  padding: 5px;
+  cursor: pointer;
+}
